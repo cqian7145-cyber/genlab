@@ -1,0 +1,14 @@
+{
+  "name": "genlab-local",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GenLab local generative modeling experiments",
+  "scripts": {
+    "start": "python -m uvicorn genlab.main:api --host 127.0.0.1 --port 8765",
+    "test": "node tests/math.test.cjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
